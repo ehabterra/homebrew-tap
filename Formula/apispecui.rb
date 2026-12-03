@@ -61,23 +61,23 @@ class Apispecui < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ehabterra/apispec/releases/download/v0.5.11/apispecui-darwin-arm64"
-      sha256 "84c58157142ffc6447b71c52732a3c3fb2652578b0714e7d7fe791e2a6a7602b"
+      url "https://github.com/ehabterra/apispec/releases/download/v0.5.12/apispecui-darwin-arm64"
+      sha256 "c1538de0154eeeb19db3db9208fd881ba6af2ee72ee87e365f849af8631839e2"
     end
     on_intel do
-      url "https://github.com/ehabterra/apispec/releases/download/v0.5.11/apispecui-darwin-amd64"
-      sha256 "ecdec82cbd577e783a2bf230bfe8b5a6b50f261a9346bb1af8bca43134a1f726"
+      url "https://github.com/ehabterra/apispec/releases/download/v0.5.12/apispecui-darwin-amd64"
+      sha256 "68e9584a513695afe2e6b1fa6349966f72b19b044a9011589ad427b818e387e8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ehabterra/apispec/releases/download/v0.5.11/apispecui-linux-arm64"
-      sha256 "26f21019230dfc5e14a696041fb4b9985b22ee3dad55be0ebfba6448f705f940"
+      url "https://github.com/ehabterra/apispec/releases/download/v0.5.12/apispecui-linux-arm64"
+      sha256 "ff52de6d367f8827bc1fc248a66663a3863e6a73bd72cd5aad84727d959f51ee"
     end
     on_intel do
-      url "https://github.com/ehabterra/apispec/releases/download/v0.5.11/apispecui-linux-amd64"
-      sha256 "94487c3db96eea7b7a2db71e55712ea6650b68e877131dac33d51b3433496f2d"
+      url "https://github.com/ehabterra/apispec/releases/download/v0.5.12/apispecui-linux-amd64"
+      sha256 "9f33cea092867c14c2ee7bbdb5c5654a2a0c175ede83c089d2016af1d710b5e4"
     end
   end
 
