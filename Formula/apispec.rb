@@ -57,23 +57,23 @@ class Apispec < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ehabterra/apispec/releases/download/v0.5.19/apispec-darwin-arm64"
-      sha256 "e47a67fc70dff06786db35eb3659f17a77587ed6e453ae530bd476c7ff5e84f8"
+      url "https://github.com/ehabterra/apispec/releases/download/v0.5.20/apispec-darwin-arm64"
+      sha256 "c7f20876f2e3a9700c928258bf0420fedc30c533803fd7815766d0ca0e6ca1cd"
     end
     on_intel do
-      url "https://github.com/ehabterra/apispec/releases/download/v0.5.19/apispec-darwin-amd64"
-      sha256 "d8047696adb90b59784a8fcd4236861a9bf095e2ccb3d7261bb225b17fac921b"
+      url "https://github.com/ehabterra/apispec/releases/download/v0.5.20/apispec-darwin-amd64"
+      sha256 "7257b7150e929948cb9500581856a3124694820dcc7cec4c7bfe58441ae0f479"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ehabterra/apispec/releases/download/v0.5.19/apispec-linux-arm64"
-      sha256 "bcd9863fe1d39f18573de512292d0f5d5a7caac71bae2b7c0692cf703d859f65"
+      url "https://github.com/ehabterra/apispec/releases/download/v0.5.20/apispec-linux-arm64"
+      sha256 "3ab71d0d3c408235b42b65da46ad3930f92de83a5228ef22d426861f123cd8d4"
     end
     on_intel do
-      url "https://github.com/ehabterra/apispec/releases/download/v0.5.19/apispec-linux-amd64"
-      sha256 "a63902e6114120554ad274b207abfc2744c644dcff213cabbb8d22f551ad4e37"
+      url "https://github.com/ehabterra/apispec/releases/download/v0.5.20/apispec-linux-amd64"
+      sha256 "231e63d21d032c5d59e0fa1af6ba20e099fea1da11edd5ab2a57028184c45225"
     end
   end
 
